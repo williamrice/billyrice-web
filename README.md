@@ -22,7 +22,7 @@ settings, and immutable revisions from `/admin/tools/mermaid`.
 
 ## Local development
 
-Requirements: Node.js 24, npm 11, and Docker.
+Requirements: Node.js 26, npm 11, and Docker.
 
 ```bash
 cp .env.example .env
@@ -59,7 +59,7 @@ Keep the localhost redirect URI if you also sign in using `npm run dev`.
 
 ## Vercel deployment
 
-The production application uses the Node.js 24 Vercel runtime and a Neon
+The production application uses the Node.js 26 Vercel runtime and a Neon
 database connected through the Vercel Marketplace. Keep these generated
 connection variables available in Preview and Production:
 
