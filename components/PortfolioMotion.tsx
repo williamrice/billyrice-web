@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useReducedMotion, useScroll, useSpring, useTransform } from "framer-motion";
+import { motion, useScroll, useSpring, useTransform } from "framer-motion";
 import type { ReactNode } from "react";
 import { useLayoutEffect, useRef } from "react";
 
@@ -40,13 +40,12 @@ export function Reveal({
   className?: string;
   delay?: number;
 }) {
-  const reduceMotion = useReducedMotion();
-
   return (
     <motion.div
+      data-portfolio-motion=""
       className={className}
-      initial={reduceMotion ? false : { opacity: 0, y: 28 }}
-      whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
+      initial={{ opacity: 0, y: 28 }}
+      whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-80px" }}
       transition={{ duration: 0.7, delay, ease: [0.22, 1, 0.36, 1] }}
     >
@@ -57,7 +56,6 @@ export function Reveal({
 
 export function SystemPortrait({ children }: { children: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
-  const reduceMotion = useReducedMotion();
   const { scrollYProgress } = useScroll({
     target: ref,
     offset: ["start end", "end start"],
@@ -68,8 +66,9 @@ export function SystemPortrait({ children }: { children: ReactNode }) {
   return (
     <motion.div
       ref={ref}
+      data-portfolio-motion=""
       className="hero-system"
-      style={reduceMotion ? undefined : { y, rotateZ: rotate }}
+      style={{ y, rotateZ: rotate }}
     >
       {children}
     </motion.div>
