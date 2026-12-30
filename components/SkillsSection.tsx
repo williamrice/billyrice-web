@@ -1,28 +1,28 @@
-import { Blocks, GitPullRequestArrow, UsersRound } from "lucide-react";
-import CodeMark from "./CodeMark";
-import { Reveal } from "./PortfolioMotion";
+import { Blocks, GitPullRequestArrow, UsersRound } from 'lucide-react';
+import CodeMark from './CodeMark';
+import { Reveal } from './PortfolioMotion';
 
 const expertise = [
   {
     icon: GitPullRequestArrow,
-    title: "Implementation",
-    lead: "The last mile matters.",
-    body: "I move comfortably from an ambiguous requirement to tested, observable production code—without losing sight of performance, accessibility, or the people maintaining it next.",
-    detail: "TypeScript · React · Next.js · Node · .NET · SQL",
+    title: 'Implementation',
+    lead: 'The last mile matters.',
+    body: 'I like taking an idea and seeing it all the way to production: tested, fast, accessible, and easy for the next developer to pick up.',
+    detail: 'TypeScript · React · Next.js · Node · .NET · SQL',
   },
   {
     icon: Blocks,
-    title: "Software design",
-    lead: "Simple where it can be. Rigorous where it must be.",
-    body: "I shape boundaries, data models, and interfaces around real constraints. The goal is not clever architecture; it is a system that stays understandable as the product and team evolve.",
-    detail: "Architecture · APIs · Data · Security · Reliability",
+    title: 'Software design',
+    lead: 'Proven practices, maintainable code.',
+    body: 'I care a lot about doing things the right way up front: clear boundaries, solid data models, sensible APIs, and proven engineering practices. The result is maintainable code that teams can understand, test, and build on without fighting the system.',
+    detail: 'Architecture · APIs · Data · Security · Reliability',
   },
   {
     icon: UsersRound,
-    title: "Leadership",
-    lead: "Clarity creates momentum.",
-    body: "I make decisions legible, surface risk early, mentor with context, and build alignment across technical and non-technical groups. Teams do their best work when trust is part of the system.",
-    detail: "Direction · Mentorship · Communication · Delivery",
+    title: 'Leadership',
+    lead: 'Clear expectations, steady delivery.',
+    body: 'I work with engineers and non-technical partners to keep priorities clear and projects on track. Most of the time, that comes down to listening well, sharing context early, and being honest about trade-offs.',
+    detail: 'Direction · Mentorship · Communication · Delivery',
   },
 ];
 
@@ -45,13 +45,22 @@ export default function SkillsSection() {
                 <article className="expertise-row group">
                   <CodeMark />
                   <div>
-                    <Icon className="mb-6 size-7 text-primary" strokeWidth={1.5} />
+                    <Icon
+                      className="mb-6 size-7 text-primary"
+                      strokeWidth={1.5}
+                    />
                     <h3>{item.title}</h3>
                   </div>
                   <div>
-                    <p className="mb-3 text-lg font-medium text-foreground">{item.lead}</p>
-                    <p className="leading-7 text-muted-foreground">{item.body}</p>
-                    <p className="mt-5 font-mono text-[10px] uppercase tracking-[.16em] text-primary/80">{item.detail}</p>
+                    <p className="mb-3 text-lg font-medium text-foreground">
+                      {item.lead}
+                    </p>
+                    <p className="leading-7 text-muted-foreground">
+                      {item.body}
+                    </p>
+                    <p className="mt-5 font-mono text-[10px] uppercase tracking-[.16em] text-primary/80">
+                      {item.detail}
+                    </p>
                   </div>
                 </article>
               </Reveal>

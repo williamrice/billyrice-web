@@ -43,8 +43,9 @@ export default function AboutSection() {
             <div className="mt-9 space-y-7 text-base leading-7 text-muted-foreground sm:space-y-6 sm:text-lg sm:leading-8">
               <p>
                 Before software became my full-time work, I spent more than a
-                decade in law enforcement. Today, I also serve my community as
-                an elected city council member.
+                decade in law enforcement and later served as an elected city
+                council member. Today, I continue serving my community on the
+                Red River Wastewater Authority board.
               </p>
               <p>
                 Those experiences sharpened the same instincts I bring to
